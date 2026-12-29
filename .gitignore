@@ -1,0 +1,6 @@
+__pycache__/
+web/
+*.zip
+snapshots.db
+supabase-config.js
+sample/run.log
